@@ -1,0 +1,52 @@
+body 
+{
+	background-color: midnightblue;
+}
+table
+{
+	border: 3px solid lightgray;
+	border-collapse: collapse;
+}
+th 
+{
+	color: lightskyblue;
+	font-family: Georgia;
+	font-size: 26px;
+}
+td 
+{
+	color: lightpink;
+	font-family: papyrus;
+	font-size: 20px;
+	text-align: center;
+}
+a:link, a:visited
+{
+	color: purple;
+	background-color: lightsteelblue;
+	text-decoration: none;
+	text-align: center;
+	padding: 5px;
+	display: inline-block;
+	border-radius: 5px;
+	font-family: tahoma;
+	font-size: 15px;
+}
+a:hover, a:active
+{
+	color: hotpink;
+	background-color: lightgreen;
+	text-decoration: none;
+	text-align: center;
+	padding: 5px;
+	display: inline-block;
+	border-radius: 5px;
+	font-family: tahoma;
+	font-size: 15px;
+}
+p 
+{
+	color: ghostwhite;
+	font-family: arial;
+	font-size: 15px;
+}

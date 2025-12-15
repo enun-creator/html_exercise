@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Links</title>
+
+	<style>
+		a:link 
+		{
+			color: purple;
+			background-color: lightpink;
+			text-decoration: none;
+		}
+
+		a:visited
+		{
+			color: green;
+			background-color: lightpink;
+			text-decoration: none;
+		}
+
+		a:hover 
+		{
+			color: darkcyan;
+			background-color: lightblue;
+			text-decoration: none;
+		}
+
+		a:active
+		{
+			color: darkred;
+			background-color: lightblue;
+			text-decoration: none;
+		}
+	</style>
+
+
+
+
+</head>
+<body>
+
+<h3>Internal Link</h3>
+<a href="html_colors.html">HTML Colors</a>
+
+<h3>External Link</h3>
+<a href="https://www.jype.com/">Click here to go to JYP website</a>
+
+<h3>Target Attributes</h3>
+<a href="ainunweek4_2023886402.html" target="_blank">Visit my website</a><br>
+
+<a href="html_images.html" target="_self">Click here to see images</a>
+
+<h3>Image as links</h3>
+<a href="html_style.html" target="_blank" title="HTML Style">
+	<img src="button/button.png">
+</a>
+
+<h3>Button as Link</h3>
+<button onclick="document.location='html_images.html'">HTML Images</button>
+
+
+
+
+
+</body>
+</html>

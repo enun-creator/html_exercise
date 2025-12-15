@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Table</title>
+
+	<style>
+		table, tr, th, td 
+		{
+			border: 2px solid red;
+			border-collapse: collapse;
+		}
+		th, td 
+		{
+			padding: 45px;
+		}
+		th 
+		{
+			background-color: lightpink;
+			color: beige;
+		}
+		tr:nth-child(odd) 
+		{
+			background-color: lightgreen;
+		}
+		tr:nth-child(even)
+		{
+			background-color: lightblue;
+		}
+		td 
+		{
+			text-align: center;
+		}
+		tr:hover 
+		{
+			background-color: lightgoldenrodyellow ;
+		}
+
+	</style>
+
+</head>
+<body>
+
+	<h1>Basic Table</h1>
+
+	<table style="width:100%">
+		<caption>Table 1: Basic HTML Table</caption>
+		<tr>
+			<th style="width:30%">Name</th>
+			<th style="width:15%">Student ID</th>
+			<th style="width:45%">Pitcure</th>
+			<th style="width:10%">Phone Num</th>
+		</tr>
+
+		<tr>
+			<td>Nur Ainatul Mardiah Mat Nawi</td>
+			<td>2010360232</td>
+			<td><img src="image/white.jpg" style="height: 100px; width: 150px;"></td>
+			<td>0189526354</td>
+		</tr>
+
+		<tr style="height:250px">
+			<td>Ainun Sakinah Abdul Malik</td>
+			<td>2023886402</td>
+			<td><img src="animation/ocean.gif" style="height: 100px; width: 150px;"></td>
+			<td>0194740566</td>
+		</tr>
+
+		<tr>
+			<td>Amirah Izzati Mohd Rizal</td>
+			<td>2023569842</td>
+			<td><img src="image/ragdoll.jpg" style="height: 100px; width: 150px;"></td>
+			<td>0125487526</td>
+		</tr>
+	</table>
+
+	<h1>Colspan</h1>
+
+	<table style="width:100%">
+		<caption>Table 2: Merge same header or column</caption>
+
+		<tr>
+			<th>Name</th>
+			<th>Student ID</th>
+			<th colspan="3">Subject</th>
+		</tr>
+
+		<tr>
+			<td>Nur Aina</td>
+			<td>2025986512</td>
+			<td>IMD313</td>
+			<td>IMD317</td>
+			<td>IMD318</td>
+		</tr>
+		
+	</table>
+
+	<h1>Rowspan</h1>
+
+	<table style="width:70%">
+		<caption>Table 3:Merge row</caption>
+
+		<tr>
+			<th>Name</th>
+			<td>Aina</td>
+		</tr>
+
+		<tr>
+			<th rowspan="2">Email</th>
+			<td>aina@gmail.com</td>
+		</tr>
+
+		<tr>
+			<td>nuraina@gmail.com</td>
+		</tr>
+
+		<tr>
+			<th>Alamat</th>
+			<td rowspan="2">Kelantan</td>
+		</tr>
+
+		<tr>
+			<th>Alamat</th>
+		</tr>
+		
+	</table>
+
+
+</body>
+</html>
